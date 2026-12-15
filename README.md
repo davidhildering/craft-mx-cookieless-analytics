@@ -5,7 +5,7 @@ Cookieless, privacy-friendly web analytics for [Craft CMS](https://craftcms.com)
 - **No cookies, no consent banner.** MetriXs sets no cookies and stores no personal data or persistent identifiers, so no consent is required under the ePrivacy Directive / GDPR cookie rules.
 - **Opt-in, off by default.** Installing the plugin loads nothing and sends nothing. Tracking starts only after you paste your site API key and enable tracking.
 - **Automatic verification.** No DNS records, no template edits: the plugin proves domain ownership to MetriXs itself.
-- **EU-hosted.** Data lives on MetriXs servers in Germany and never leaves the EU.
+- **EU-hosted.** Data is stored on MetriXs servers in Germany.
 - **Admin exclusion.** Users with admin access are excluded by default, so your own visits never pollute your stats. Regular logged-in users are still tracked.
 
 ## Installation
@@ -56,7 +56,7 @@ Turn off **Enable tracking** to pause instantly. To disconnect the site entirely
 
 ## Privacy
 
-What MetriXs does **not** do: no cookies, no visitor IP storage (daily-rotating salted hash only), no cross-day visitor identification, no data outside the EU. Details: [metrixs.eu/data-policy](https://metrixs.eu/data-policy).
+What MetriXs does **not** do: no cookies, no visitor IP storage (daily-rotating salted hash only), no cross-day visitor identification. Details: [metrixs.eu/data-policy](https://metrixs.eu/data-policy).
 
 ## License
 
